@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Personal and academic documents
+*.docx
+*.pdf
+
+# Dataset files
+*.csv
+*.zip
+
+# Research and development files
+*.ipynb
+code img.py
+test_ollama.py
+/MAIN PROJECT/
